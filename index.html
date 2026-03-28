@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OSRS Slayer Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Crimson+Pro:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- SIDEBAR -->
+  <aside id="sidebar">
+    <div id="logo">
+      <span class="skull">☠</span>
+      <span class="logo-text">OSRS Slayer</span>
+    </div>
+    <div id="search-wrap">
+      <input id="search" type="text" placeholder="Search monster…" autocomplete="off" />
+    </div>
+    <nav id="nav"></nav>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main id="main">
+    <div id="empty-state">
+      <div class="empty-skull">☠</div>
+      <h2>Select a monster to begin</h2>
+      <p>Choose from the sidebar or pick a popular task below</p>
+      <div id="quick-picks"></div>
+    </div>
+    <div id="monster-page" hidden></div>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
